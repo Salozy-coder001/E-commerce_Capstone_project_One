@@ -1,0 +1,17 @@
+{
+  "name": "NaijaMarket — Nigerian SME Marketplace",
+  "short_name": "NaijaMarket",
+  "description": "AI-Powered Multi-Vendor Digital Marketplace for Nigerian SMEs",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#047857",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
